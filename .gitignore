@@ -1,0 +1,7 @@
+# Ignore environment and secrets
+.env
+app/services/replace.txt
+
+# Ignore Python cache and logs
+__pycache__/
+*.log
