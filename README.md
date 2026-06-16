@@ -16,24 +16,7 @@ It integrates multiple services:
 - Logging and monitoring
 - Modular design with `app/core`, `app/services`, `app/utils`, and `app/ui`
 
----
 
-## 📂 Project Structure
-SMART-FARMER-ASSISTANT/
-│
-├── app/
-│   ├── core/                # Core logic (rules, orchestrator, schemas)
-│   ├── services/            # Weather, LLM, translation services
-│   ├── ui/                  # Streamlit app
-│   └── utils/               # Logger and helpers
-│
-├── .env                     # Environment variables (ignored by Git)
-├── .gitignore               # Ignore secrets, logs, caches
-├── farmer_assistant.log     # Log file (ignored by Git)
-├── main.py                  # Entry point
-└── README.md                # Project documentation
-
-Code
 
 ---
 
